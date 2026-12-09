@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f7f6">
+    <title>Riddles Chatbot</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <main class="app-shell">
+        <aside class="sidebar" id="sidebar">
+            <div class="brand">
+                <div class="brand-mark" aria-hidden="true">?</div>
+                <div>
+                    <h1>Riddles Chatbot</h1>
+                    <p>Your little corner of curiosity</p>
+                </div>
+            </div>
+            <button class="new-chat" id="new-chat-btn" type="button">
+                <span aria-hidden="true">＋</span> New conversation
+            </button>
+            <div class="history-heading-row">
+                <div class="history-heading">YOUR CHATS</div>
+                <button class="clear-history-btn" id="clear-history-btn" type="button">Clear all</button>
+            </div>
+            <nav class="conversation-list" id="conversation-list" aria-label="Previous conversations"></nav>
+            <div class="sidebar-note">
+                <span aria-hidden="true">✦</span>
+                <p>A fresh riddle is only a question away.</p>
+            </div>
+        </aside>
+
+        <section class="chat-panel">
+            <header class="chat-header">
+                <button class="back-button" id="back-btn" type="button" aria-label="Back to conversations">‹</button>
+                <div class="bot-avatar" aria-hidden="true">✳</div>
+                <div class="header-copy">
+                    <h2>Riddle Bot</h2>
+                    <p><span class="online-dot"></span> Here to tease your brain</p>
+                </div>
+            </header>
+
+            <div class="chat-box" id="chat-box" aria-live="polite">
+                <div class="welcome-card" id="welcome-card">
+                    <div class="welcome-icon" aria-hidden="true">✦</div>
+                    <h2>A little mystery, perhaps?</h2>
+                    <p>Ask me for a riddle and I’ll try to stump you.</p>
+                </div>
+            </div>
+
+            <form class="composer-wrap" id="message-form">
+                <div class="input-row">
+                    <input type="text" id="user-input" placeholder="Ask for a riddle or tell me what you’re curious about..." autocomplete="off" maxlength="1000" aria-label="Your message">
+                    <button class="send-btn" id="send-btn" type="submit" aria-label="Send message">
+                        <span>Send</span><span aria-hidden="true">↗</span>
+                    </button>
+                </div>
+                <p class="composer-hint">Press Enter to send  </p>
+            </form>
+        </section>
+    </main>
+    <button class="chatbot-launcher" id="chatbot-launcher" type="button" aria-label="Open Riddle Bot" title="Open Riddle Bot">
+        <span aria-hidden="true">✳</span>
+    </button>
+    <script src="/script.js"></script>
+</body>
+</html>
